@@ -1,0 +1,28 @@
+{
+  "version": "0.9.0",
+  "description": "A database client with charts, dashboards, and an MCP server for AI clients.",
+  "homepage": "https://dbselect.app",
+  "license": {
+    "identifier": "Proprietary",
+    "url": "https://dbselect.app/docs/license"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://dl.dbselect.app/builds/0.9.0/dbSelect-0.9.0-win-x64.exe",
+      "hash": "e29acdad3b174106efd0d055b06e20532539ee3030f1216491866e2c423a5f15"
+    },
+    "arm64": {
+      "url": "https://dl.dbselect.app/builds/0.9.0/dbSelect-0.9.0-win-arm64.exe",
+      "hash": "cd8f16c0cbb69a4ca571606397589d9c55cdca8d39472ee34997038456e43893"
+    }
+  },
+  "installer": {
+    "args": ["/S"]
+  },
+  "uninstaller": {
+    "script": [
+      "$uninstaller = \"$env:LOCALAPPDATA\\Programs\\dbSelect\\Uninstall dbSelect.exe\"",
+      "if (Test-Path $uninstaller) { Start-Process -FilePath $uninstaller -ArgumentList '/S' -Wait }"
+    ]
+  }
+}
