@@ -1,19 +1,19 @@
 {
-  "version": "0.9.3",
+  "version": "1.0.0",
   "description": "A database client with charts, dashboards, and an MCP server for AI clients.",
   "homepage": "https://dbselect.app",
   "license": {
-    "identifier": "Proprietary",
+    "identifier": "(PolyForm-Noncommercial-1.0.0 OR LicenseRef-PolyForm-Free-Trial-1.0.0 OR LicenseRef-Hypoxia-Commercial-1.0.0) AND LicenseRef-Hypoxia-Builds-1.0.0",
     "url": "https://dbselect.app/docs/license"
   },
   "architecture": {
     "64bit": {
-      "url": "https://dl.dbselect.app/builds/0.9.3/dbSelect-0.9.3-win-x64.exe",
-      "hash": "34eff72f8ed2d2e868a13584716ecb7a9d2c94f243318a06508c732de19cda16"
+      "url": "https://dl.dbselect.app/builds/1.0.0/dbSelect-1.0.0-win-x64.exe",
+      "hash": "d126ac95ae742b159af4413535258c5a01df671cee86842b43d4f5f03eac3f25"
     },
     "arm64": {
-      "url": "https://dl.dbselect.app/builds/0.9.3/dbSelect-0.9.3-win-arm64.exe",
-      "hash": "ab26befc99750afa646120dfe5335ca704ad877e1fe326a847fc45c18ee0cc52"
+      "url": "https://dl.dbselect.app/builds/1.0.0/dbSelect-1.0.0-win-arm64.exe",
+      "hash": "dcc770e44a3159cbef6393b9d28f410097693e8c8950c6f56cea3ce90bb2e6c8"
     }
   },
   "installer": {
