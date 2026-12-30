@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "A database client with charts, dashboards, and an MCP server for AI clients.",
   "homepage": "https://dbselect.app",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://dl.dbselect.app/builds/1.1.0/dbSelect-1.1.0-win-x64.exe",
-      "hash": "610dd167eea77c1e0235f2ade4fa65b6e57f5c0f514d0806c3f3a952128d51ee"
+      "url": "https://dl.dbselect.app/builds/1.2.0/dbSelect-1.2.0-win-x64.exe",
+      "hash": "df5112850169f3978cdaf4cfa56689d10c332cec12116989715db71506f214db"
     },
     "arm64": {
-      "url": "https://dl.dbselect.app/builds/1.1.0/dbSelect-1.1.0-win-arm64.exe",
-      "hash": "358f5a5d51e790646391f29f39cf9b919fa39765153d0a1ad089544e55549dc5"
+      "url": "https://dl.dbselect.app/builds/1.2.0/dbSelect-1.2.0-win-arm64.exe",
+      "hash": "c9c21c357f3268b81a9e72ce80602ac8f67a4de58c9703336a7cf5d928036ab7"
     }
   },
   "installer": {
